@@ -1,0 +1,1 @@
+"""Hospital Assistance Backend Package."""
